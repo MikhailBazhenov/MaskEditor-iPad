@@ -1,0 +1,25 @@
+# Xcode / macOS
+.DS_Store
+*.xcuserstate
+xcuserdata/
+DerivedData/
+build/
+*.ipa
+*.app/
+*.dSYM/
+*.xcarchive/
+.swiftpm/
+
+# Local data and credentials
+.env
+.env.*
+!.env.example
+*.p12
+*.mobileprovision
+*.cer
+*.key
+
+# Editor caches
+.idea/
+.vscode/
+__pycache__/

@@ -1,0 +1,180 @@
+// !$*UTF8*$!
+{
+  archiveVersion = 1;
+  classes = {};
+  objectVersion = 56;
+  objects = {
+/* Begin PBXBuildFile section */
+    F436E3AEFDC6663666C72D50 /* MaskEditorApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61D03BA97B63A4BC6CEE8B8C /* MaskEditorApp.swift */; };
+    4F7AF2F17280623B9C149AE8 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0774406229F556FB41D17AF7 /* Models.swift */; };
+    B5A9C13493B35264AE75AF28 /* PNGCodec.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A3930E2CE2112E9AB01AA31 /* PNGCodec.swift */; };
+    8E2842F5511EA6426C15312A /* FolderRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC9CCA435B829EF4768B1554 /* FolderRepository.swift */; };
+    3CEB9FD643C6EE881BE072B1 /* EditorStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 65F035864C6B2B36DE009939 /* EditorStore.swift */; };
+    C1559999F2235E3CCDD308C6 /* MaskCanvasView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FAD82BC4AAB6A45A95E2755 /* MaskCanvasView.swift */; };
+    F1E531B36EC613D38080C15A /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2F0C97F8021B2A48D311526 /* ContentView.swift */; };
+    515AEF023F1426E25E5D819F /* MaskPNG.c in Sources */ = {isa = PBXBuildFile; fileRef = 46D15CD6195F3D1BA4FE3F75 /* MaskPNG.c */; };
+    49E246DF2BE16F97008B6FEB /* Samples in Resources */ = {isa = PBXBuildFile; fileRef = 1740351E896DC59374C0363C /* Samples */; };
+    987CE826B95304BB173B5AE7 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CED84A97743D2F97FAA7C4BD /* Assets.xcassets */; };
+    B2A01CB3C4D5E6F708192031 /* MaskShaders.metal in Sources */ = {isa = PBXBuildFile; fileRef = B2A01CB3C4D5E6F708192032 /* MaskShaders.metal */; };
+    A4C001010000000000000011 /* LibraryPaths.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4C001010000000000000001 /* LibraryPaths.swift */; };
+    A4C001010000000000000012 /* ZIPExporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4C001010000000000000002 /* ZIPExporter.swift */; };
+    A4C001010000000000000013 /* TransferServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4C001010000000000000003 /* TransferServer.swift */; };
+    A4C001010000000000000014 /* TransferPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4C001010000000000000004 /* TransferPanel.swift */; };
+    A4C001010000000000000021 /* transfer.html in Resources */ = {isa = PBXBuildFile; fileRef = A4C001010000000000000022 /* transfer.html */; };
+/* End PBXBuildFile section */
+/* Begin PBXFileReference section */
+    61D03BA97B63A4BC6CEE8B8C /* MaskEditorApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MaskEditorApp.swift; sourceTree = "<group>"; };
+    0774406229F556FB41D17AF7 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+    8A3930E2CE2112E9AB01AA31 /* PNGCodec.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PNGCodec.swift; sourceTree = "<group>"; };
+    CC9CCA435B829EF4768B1554 /* FolderRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FolderRepository.swift; sourceTree = "<group>"; };
+    65F035864C6B2B36DE009939 /* EditorStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditorStore.swift; sourceTree = "<group>"; };
+    5FAD82BC4AAB6A45A95E2755 /* MaskCanvasView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MaskCanvasView.swift; sourceTree = "<group>"; };
+    D2F0C97F8021B2A48D311526 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+    46D15CD6195F3D1BA4FE3F75 /* MaskPNG.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = MaskPNG.c; sourceTree = "<group>"; };
+    4CA2EBE2D20FEA5A8027D935 /* MaskPNG.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = MaskPNG.h; sourceTree = "<group>"; };
+    A240B7E05EE0C7A8364CFA23 /* MaskEditor-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = MaskEditor-Bridging-Header.h; sourceTree = "<group>"; };
+    1740351E896DC59374C0363C /* Samples */ = {isa = PBXFileReference; lastKnownFileType = folder; path = Samples; sourceTree = "<group>"; };
+    CED84A97743D2F97FAA7C4BD /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+    EF6F8644DE8B4F64EE368922 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+    117895E7A4BEFF49DF4CB512 /* MaskEditor.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MaskEditor.app; sourceTree = BUILT_PRODUCTS_DIR; };
+    B2A01CB3C4D5E6F708192032 /* MaskShaders.metal */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.metal; path = MaskShaders.metal; sourceTree = "<group>"; };
+    A4C001010000000000000001 /* LibraryPaths.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryPaths.swift; sourceTree = "<group>"; };
+    A4C001010000000000000002 /* ZIPExporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ZIPExporter.swift; sourceTree = "<group>"; };
+    A4C001010000000000000003 /* TransferServer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransferServer.swift; sourceTree = "<group>"; };
+    A4C001010000000000000004 /* TransferPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransferPanel.swift; sourceTree = "<group>"; };
+    A4C001010000000000000022 /* transfer.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = transfer.html; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+/* Begin PBXGroup section */
+    55BC601D3C24ADC37B31739E = {isa = PBXGroup; children = (0B2DA206010BA945EAC2DEE1 /* MaskEditor */, 886076EDD081755FA872DCA0 /* Products */,); sourceTree = "<group>"; };
+    0B2DA206010BA945EAC2DEE1 /* MaskEditor */ = {isa = PBXGroup; children = (4F0CF49C3E6CDC63F0AAD7CB /* Sources */, 1740351E896DC59374C0363C /* Samples */, A4C001010000000000000023 /* Web */, CED84A97743D2F97FAA7C4BD /* Assets.xcassets */, EF6F8644DE8B4F64EE368922 /* Info.plist */,); path = MaskEditor; sourceTree = "<group>"; };
+    4F0CF49C3E6CDC63F0AAD7CB /* Sources */ = {isa = PBXGroup; children = (
+       61D03BA97B63A4BC6CEE8B8C /* MaskEditorApp.swift */,
+       0774406229F556FB41D17AF7 /* Models.swift */,
+       8A3930E2CE2112E9AB01AA31 /* PNGCodec.swift */,
+       CC9CCA435B829EF4768B1554 /* FolderRepository.swift */,
+       65F035864C6B2B36DE009939 /* EditorStore.swift */,
+       5FAD82BC4AAB6A45A95E2755 /* MaskCanvasView.swift */,
+       D2F0C97F8021B2A48D311526 /* ContentView.swift */,
+       B2A01CB3C4D5E6F708192032 /* MaskShaders.metal */,
+       A4C001010000000000000001 /* LibraryPaths.swift */,
+       A4C001010000000000000002 /* ZIPExporter.swift */,
+       A4C001010000000000000003 /* TransferServer.swift */,
+       A4C001010000000000000004 /* TransferPanel.swift */,
+       46D15CD6195F3D1BA4FE3F75 /* MaskPNG.c */,
+       4CA2EBE2D20FEA5A8027D935 /* MaskPNG.h */,
+       A240B7E05EE0C7A8364CFA23 /* MaskEditor-Bridging-Header.h */,
+    ); path = Sources; sourceTree = "<group>"; };
+    A4C001010000000000000023 /* Web */ = {isa = PBXGroup; children = (A4C001010000000000000022 /* transfer.html */,); path = Web; sourceTree = "<group>"; };
+    886076EDD081755FA872DCA0 /* Products */ = {isa = PBXGroup; children = (117895E7A4BEFF49DF4CB512 /* MaskEditor.app */,); name = Products; sourceTree = "<group>"; };
+/* End PBXGroup section */
+/* Begin PBXNativeTarget section */
+    0E8A3AD980EC179856012B7E /* MaskEditor */ = {
+       isa = PBXNativeTarget;
+       buildConfigurationList = 6FDA2BAA7D6989D50B5E6693 /* Build configuration list for PBXNativeTarget "MaskEditor" */;
+       buildPhases = (1CDF2F71A52B082132B04DFF /* Sources */, CF5BDB0BEAFE176F9629192A /* Frameworks */, C02F1309AF4906C92F1EAD44 /* Resources */,);
+       buildRules = (); dependencies = (); name = MaskEditor;
+       productName = MaskEditor; productReference = 117895E7A4BEFF49DF4CB512 /* MaskEditor.app */; productType = "com.apple.product-type.application";
+    };
+/* End PBXNativeTarget section */
+/* Begin PBXSourcesBuildPhase section */
+    1CDF2F71A52B082132B04DFF /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (
+      F436E3AEFDC6663666C72D50 /* MaskEditorApp.swift in Sources */,
+      4F7AF2F17280623B9C149AE8 /* Models.swift in Sources */,
+      B5A9C13493B35264AE75AF28 /* PNGCodec.swift in Sources */,
+      8E2842F5511EA6426C15312A /* FolderRepository.swift in Sources */,
+      3CEB9FD643C6EE881BE072B1 /* EditorStore.swift in Sources */,
+      C1559999F2235E3CCDD308C6 /* MaskCanvasView.swift in Sources */,
+      F1E531B36EC613D38080C15A /* ContentView.swift in Sources */,
+      B2A01CB3C4D5E6F708192031 /* MaskShaders.metal in Sources */,
+      A4C001010000000000000011 /* LibraryPaths.swift in Sources */,
+      A4C001010000000000000012 /* ZIPExporter.swift in Sources */,
+      A4C001010000000000000013 /* TransferServer.swift in Sources */,
+      A4C001010000000000000014 /* TransferPanel.swift in Sources */,
+      515AEF023F1426E25E5D819F /* MaskPNG.c in Sources */,
+    ); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXSourcesBuildPhase section */
+/* Begin PBXFrameworksBuildPhase section */
+    CF5BDB0BEAFE176F9629192A /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+/* Begin PBXResourcesBuildPhase section */
+    C02F1309AF4906C92F1EAD44 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (49E246DF2BE16F97008B6FEB /* Samples in Resources */, 987CE826B95304BB173B5AE7 /* Assets.xcassets in Resources */, A4C001010000000000000021 /* transfer.html in Resources */,); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+/* Begin PBXProject section */
+    98F54143AB4E86B28C3AFEE0 /* Project object */ = {
+       isa = PBXProject;
+       attributes = { BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 2600; TargetAttributes = {
+           0E8A3AD980EC179856012B7E = { CreatedOnToolsVersion = 26.0; };
+       }; };
+       buildConfigurationList = BA5DCCC23CC4DC2D0F2ACB03 /* Build configuration list for PBXProject */;
+       compatibilityVersion = "Xcode 14.0"; developmentRegion = ru; hasScannedForEncodings = 0; knownRegions = (ru, en, Base);
+       mainGroup = 55BC601D3C24ADC37B31739E; productRefGroup = 886076EDD081755FA872DCA0 /* Products */; projectDirPath = ""; projectRoot = "";
+       targets = (0E8A3AD980EC179856012B7E /* MaskEditor */,);
+    };
+/* End PBXProject section */
+/* Begin XCBuildConfiguration section */
+    877A6BA951A2EA0025A2ABE8 /* Debug */ = { isa = XCBuildConfiguration; buildSettings = {
+        ALWAYS_SEARCH_USER_PATHS = NO;
+        CLANG_ENABLE_MODULES = YES;
+        CLANG_ENABLE_OBJC_ARC = YES;
+        DEBUG_INFORMATION_FORMAT = dwarf;
+        ENABLE_TESTABILITY = YES;
+        GCC_OPTIMIZATION_LEVEL = 0;
+        IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+        SDKROOT = iphoneos;
+        SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+        SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+    }; name = Debug; };
+    959134B361DD7E21ADEA3164 /* Release */ = { isa = XCBuildConfiguration; buildSettings = {
+        ALWAYS_SEARCH_USER_PATHS = NO;
+        CLANG_ENABLE_MODULES = YES;
+        CLANG_ENABLE_OBJC_ARC = YES;
+        DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+        IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+        SDKROOT = iphoneos;
+        SWIFT_OPTIMIZATION_LEVEL = "-O";
+    }; name = Release; };
+    1E0DDAF384B911BF23BC77ED /* Debug */ = { isa = XCBuildConfiguration; buildSettings = {
+        ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+        CODE_SIGN_STYLE = Automatic;
+        CURRENT_PROJECT_VERSION = 1;
+        DEVELOPMENT_TEAM = "";
+        ENABLE_USER_SCRIPT_SANDBOXING = YES;
+        GENERATE_INFOPLIST_FILE = NO;
+        INFOPLIST_FILE = MaskEditor/Info.plist;
+        IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+        MARKETING_VERSION = 0.5.0;
+        OTHER_LDFLAGS = ("$(inherited)", "-lz");
+        PRODUCT_BUNDLE_IDENTIFIER = com.example.MaskEditor;
+        PRODUCT_NAME = "$(TARGET_NAME)";
+        SUPPORTS_MACCATALYST = NO;
+        SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+        SWIFT_OBJC_BRIDGING_HEADER = MaskEditor/Sources/MaskEditor-Bridging-Header.h;
+        SWIFT_VERSION = 5.0;
+        TARGETED_DEVICE_FAMILY = 2;
+    }; name = Debug; };
+    A1EFC270D4D6011185E1BD4D /* Release */ = { isa = XCBuildConfiguration; buildSettings = {
+        ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+        CODE_SIGN_STYLE = Automatic;
+        CURRENT_PROJECT_VERSION = 1;
+        DEVELOPMENT_TEAM = "";
+        ENABLE_USER_SCRIPT_SANDBOXING = YES;
+        GENERATE_INFOPLIST_FILE = NO;
+        INFOPLIST_FILE = MaskEditor/Info.plist;
+        IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+        MARKETING_VERSION = 0.5.0;
+        OTHER_LDFLAGS = ("$(inherited)", "-lz");
+        PRODUCT_BUNDLE_IDENTIFIER = com.example.MaskEditor;
+        PRODUCT_NAME = "$(TARGET_NAME)";
+        SUPPORTS_MACCATALYST = NO;
+        SWIFT_OBJC_BRIDGING_HEADER = MaskEditor/Sources/MaskEditor-Bridging-Header.h;
+        SWIFT_VERSION = 5.0;
+        TARGETED_DEVICE_FAMILY = 2;
+    }; name = Release; };
+/* End XCBuildConfiguration section */
+/* Begin XCConfigurationList section */
+    BA5DCCC23CC4DC2D0F2ACB03 /* Build configuration list for project */ = {isa = XCConfigurationList; buildConfigurations = (877A6BA951A2EA0025A2ABE8 /* Debug */, 959134B361DD7E21ADEA3164 /* Release */,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+    6FDA2BAA7D6989D50B5E6693 /* Build configuration list for target */ = {isa = XCConfigurationList; buildConfigurations = (1E0DDAF384B911BF23BC77ED /* Debug */, A1EFC270D4D6011185E1BD4D /* Release */,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+  };
+  rootObject = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+}
